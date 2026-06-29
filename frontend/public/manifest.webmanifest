@@ -1,0 +1,17 @@
+{
+  "name": "LUFFY AI – Elite Student Intelligence System",
+  "short_name": "LUFFY AI",
+  "description": "Futuristic AI-powered student assistant.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05060f",
+  "theme_color": "#05060f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
